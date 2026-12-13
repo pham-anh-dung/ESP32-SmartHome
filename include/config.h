@@ -34,3 +34,4 @@ constexpr float LUX_WARM_THRESHOLD  = 300.0f;
 // ================= TASK INTERVALS (ms) =================
 constexpr unsigned long DHT_INTERVAL = 2000;
 constexpr unsigned long LUX_INTERVAL = 1000;
+constexpr unsigned long DISPLAY_INTERVAL = 200;

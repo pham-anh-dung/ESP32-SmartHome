@@ -79,3 +79,17 @@ void sensorUpdate(SensorData &data) {
   data.motion      = latestState;
   data.motionEvent = hasChanged;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
