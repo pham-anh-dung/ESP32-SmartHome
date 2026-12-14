@@ -19,7 +19,7 @@ bool displayInit() {
   return true;
 }
 
-void displayUpdate(const SensorData &data) {
+void displayUpdate(const SensorData &data, AlarmState alarmState) {
   unsigned long now = millis();
   if (now - lastDisplayTime < DISPLAY_INTERVAL) {
     return;
@@ -56,5 +56,9 @@ void displayUpdate(const SensorData &data) {
     display.println("CO CHUYEN DONG!");
   }
 
+  if (alarmState == AlarmState::MUTED) {
+    display.setCursor(86, 14);
+    display.print("[MUTE]");
+  }
   display.display();
 }
